@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.hangman.controller.HangmanController"
+      fx:id="raiz" spacing="10.0" prefWidth="520.0" styleClass="raiz"
+      stylesheets="@estilos.css">
+    <padding>
+        <Insets top="16.0" right="16.0" bottom="16.0" left="16.0"/>
+    </padding>
+
+    <Label text="Nombre del jugador"/>
+    <HBox spacing="8.0">
+        <TextField fx:id="txtNombre" promptText="Escribe tu nombre" HBox.hgrow="ALWAYS"
+                   onAction="#onNuevaPartida"/>
+        <Button fx:id="btnNuevaPartida" text="Nueva partida" onAction="#onNuevaPartida"/>
+    </HBox>
+
+    <VBox fx:id="panelPartida" styleClass="panel-partida" alignment="CENTER" spacing="8.0"
+          focusTraversable="true">
+        <padding>
+            <Insets top="12.0" right="12.0" bottom="12.0" left="12.0"/>
+        </padding>
+        <Label text="Palabra secreta" styleClass="texto-suave"/>
+        <HBox fx:id="hboxCasillas" alignment="CENTER" spacing="6.0" minHeight="40.0"/>
+        <Label fx:id="lblInstruccion" styleClass="texto-instruccion" wrapText="true"/>
+        <Label fx:id="lblIntentos" styleClass="texto-suave"/>
+        <Label fx:id="lblMensaje" wrapText="true"/>
+        <Label fx:id="lblLetrasProbadas" styleClass="texto-suave" wrapText="true"/>
+    </VBox>
+
+    <Separator/>
+    <Button fx:id="btnVerHistorial" text="Ver historial" onAction="#onVerHistorial"/>
+</VBox>

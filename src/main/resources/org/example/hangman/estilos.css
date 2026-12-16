@@ -1,0 +1,45 @@
+.raiz {
+    -fx-font-size: 13px;
+}
+
+.panel-partida {
+    -fx-border-color: #b5b5b5;
+    -fx-background-color: #f4f4f4;
+}
+
+.casilla {
+    -fx-min-width: 34px;
+    -fx-min-height: 38px;
+    -fx-alignment: center;
+    -fx-border-color: #7a7a7a;
+    -fx-background-color: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Letras que no se adivinaron y se revelan al perder */
+.casilla-revelada {
+    -fx-text-fill: #c0392b;
+}
+
+.texto-suave {
+    -fx-text-fill: #666666;
+}
+
+.texto-instruccion {
+    -fx-font-weight: bold;
+}
+
+.mensaje-error {
+    -fx-text-fill: #c0392b;
+}
+
+.resultado-victoria {
+    -fx-text-fill: #1e8449;
+    -fx-font-size: 18px;
+}
+
+.resultado-derrota {
+    -fx-text-fill: #c0392b;
+    -fx-font-size: 18px;
+}
