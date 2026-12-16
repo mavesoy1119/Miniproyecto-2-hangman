@@ -1,0 +1,3 @@
+JUAN,pelota,Victoria,3
+sara,palabra,Victoria,1
+sara,palabra,Derrota,6
