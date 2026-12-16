@@ -7,28 +7,26 @@ Aplicación de escritorio en **Java y JavaFX** en la que una persona juega ahorc
 
 ## Integrantes
 
-|Nombre|Código|Correo institucional|Usuario de GitHub|
-|-|-|-|-|
-|Juan Ángel Mavesoy Rivadeneira|2535293|juan.mavesoy@correounivalle.edu.co|mavesoy1119|
-|Alejandra Villota|2437438|sarah.villota@correounivalle.edu.co|alevibs|
+| Nombre | Código | Correo institucional | Usuario de GitHub |
+|---|---|---|---|
+| Juan Ángel Mavesoy Rivadeneira | 2535293 | juan.mavesoy@correounivalle.edu.co | mavesoy1119 |
+| Alejandra Villota | 2437438 | sarah.villota@correounivalle.edu.co | alevibs |
 
 ## Requisitos
 
-* **JDK 17** o superior.
-* **Maven** (no hace falta instalarlo: el proyecto incluye el *wrapper* `mvnw` / `mvnw.cmd`).
-* JavaFX 21.0.6 (Maven lo descarga automáticamente; está declarado en `pom.xml`).
+- **JDK 17** o superior.
+- **Maven** (no hace falta instalarlo: el proyecto incluye el *wrapper* `mvnw` / `mvnw.cmd`).
+- JavaFX 21.0.6 (Maven lo descarga automáticamente; está declarado en `pom.xml`).
 
 ## Cómo ejecutar
 
 ### Opción 1: IntelliJ IDEA
-
 1. Abrir la carpeta del proyecto (`File → Open`) y esperar a que Maven cargue las dependencias.
 2. Ejecutar la clase `org.example.hangman.Launcher` (botón ▶).
 
-> El juego busca `palabras.txt` y escribe `historial.txt` en la \*\*carpeta de trabajo\*\*, que en IntelliJ y con Maven es la raíz del proyecto (donde está este README).
+> El juego busca `palabras.txt` y escribe `historial.txt` en la **carpeta de trabajo**, que en IntelliJ y con Maven es la raíz del proyecto (donde está este README).
 
 ### Opción 2: línea de comandos
-
 ```bash
 # Windows
 mvnw.cmd clean javafx:run
@@ -38,7 +36,6 @@ mvnw.cmd clean javafx:run
 ```
 
 ### Pruebas automáticas del modelo
-
 ```bash
 mvnw.cmd test        # Windows
 ./mvnw test          # macOS / Linux
@@ -54,10 +51,10 @@ mvnw.cmd test        # Windows
 
 ## Archivos de texto
 
-|Archivo|Formato|Cuándo se usa|
-|-|-|-|
-|`palabras.txt`|Una palabra por línea, en minúsculas y sin tildes|Se lee completo cada vez que se pulsa Nueva partida|
-|`historial.txt`|`nombre,palabra,resultado,errores` — ej. `Sara,palabra,Victoria,2`|Se le agrega una línea al terminar cada partida (modo *append*); se lee con Ver historial|
+| Archivo | Formato | Cuándo se usa |
+|---|---|---|
+| `palabras.txt` | Una palabra por línea, en minúsculas y sin tildes | Se lee completo cada vez que se pulsa Nueva partida |
+| `historial.txt` | `nombre,palabra,resultado,errores` — ej. `Sara,palabra,Victoria,2` | Se le agrega una línea al terminar cada partida (modo *append*); se lee con Ver historial |
 
 ## Organización (MVC)
 
@@ -65,8 +62,8 @@ mvnw.cmd test        # Windows
 src/main/java/org/example/hangman/
 ├── model/
 │   ├── Partida.java            Palabra secreta, letras probadas, errores y reglas de cada jugada
-│   ├── EstadoPartida.java      EN\_CURSO, VICTORIA, DERROTA
-│   ├── ResultadoJugada.java    ACIERTO, FALLO, REPETIDA, INVALIDA, PARTIDA\_TERMINADA
+│   ├── EstadoPartida.java      EN_CURSO, VICTORIA, DERROTA
+│   ├── ResultadoJugada.java    ACIERTO, FALLO, REPETIDA, INVALIDA, PARTIDA_TERMINADA
 │   ├── ArchivoPalabras.java    Lee palabras.txt y elige una palabra al azar
 │   ├── ArchivoHistorial.java   Agrega y lee líneas de historial.txt
 │   ├── RegistroPartida.java    Una línea del historial
@@ -87,9 +84,11 @@ src/test/java/org/example/hangman/model/
 
 ## Documentación (anexos)
 
-* [Diagrama UML de clases](docs/uml_clases.md)
-* [Matriz de pruebas](docs/matriz_pruebas.md)
-* [Registros de corrección](docs/registros_correccion.md)
+- [Informe del mini proyecto (PDF)](docs/Informe_Miniproyecto_2.pdf)
+- [Diagrama UML de clases](docs/uml_clases.md)
+- [Matriz de pruebas](docs/matriz_pruebas.md)
+- [Registros de corrección](docs/registros_correccion.md)
 
+## Versión entregada
 
-
+Commit evaluado: [43106fd](https://github.com/mavesoy1119/Miniproyecto-2-hangman/commit/43106fd16343474d4b7d4cd0bddc795c8493441c)
